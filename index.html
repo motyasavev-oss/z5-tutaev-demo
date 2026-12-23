@@ -93,12 +93,112 @@
   
   @media (max-width: 520px) { .nav { gap: 8px; } .brand { font-size: 0.98rem; min-width: 0; } .tel { font-size: 0.8rem; flex-shrink: 0; } .brand-xs-hide { display: none; } }
   @media (max-width: 360px) { .wrap { width: min(100% - 18px, 1180px); } .brand { font-size: 0.9rem; } .tel { font-size: 0.76rem; } }
+  
+  @media(min-width:861px){body{padding-bottom:76px}}
   </style>
   <link rel="canonical" href="https://motyasavev-oss.github.io/z5-tutaev-demo/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://motyasavev-oss.github.io/z5-tutaev-demo/">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Кузовной центр «5 Звезд»", "url": "https://motyasavev-oss.github.io/z5-tutaev-demo/", "telephone": "+7 (902) 334-05-50", "address": {"@type": "PostalAddress", "streetAddress": "ул. Медовая, 8 (пос. Фоминское, напротив АЗС «Газпром»)", "addressLocality": "Тутаев", "addressCountry": "RU"}, "description": "Кузовной ремонт, покраска, геометрия, сварка, бамперы", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.4", "bestRating": "5"}}</script>
+  <style id="style-switcher-css">
+  /* === STYLE SWITCHER (SKILL TOKENS) === */
+  .ssw-bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:85;display:flex;align-items:center;gap:6px;padding:7px 10px 7px 14px;border-radius:999px;background:rgba(17,19,21,.92);color:#f3f4f6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 34px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.14);max-width:calc(100vw - 24px);font-family:system-ui,-apple-system,sans-serif !important}
+  .ssw-label{font-size:12px;font-weight:600;color:rgba(255,255,255,.78);white-space:nowrap;margin-right:4px;letter-spacing:.01em}
+  .ssw-list{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .ssw-list::-webkit-scrollbar{display:none}
+  .ssw-btn{appearance:none;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#f3f4f6;font:600 12px/1 system-ui,-apple-system,sans-serif !important;padding:8px 11px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:background .18s,color .18s,transform .15s,border-color .18s;flex-shrink:0}
+  .ssw-btn:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+  .ssw-btn.is-active{background:#fff;color:#111315;border-color:#fff}
+  .ssw-dot{width:9px;height:9px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.22);flex-shrink:0}
+  @media(max-width:860px){
+    .ssw-bar{position:sticky;top:64px;left:0;right:0;bottom:auto;transform:none;border-radius:0;max-width:100%;padding:8px 12px;background:rgba(17,19,21,.95);border-left:0;border-right:0;border-top:0;box-shadow:0 4px 14px rgba(0,0,0,.16);z-index:19}
+    .ssw-label{font-size:11px}
+    .ssw-btn{padding:7px 10px;font-size:11.5px}
+  }
+  @media(max-width:480px){
+    .ssw-label{display:none}
+    .ssw-bar::before{content:"Стиль:";font-size:11px;font-weight:700;color:rgba(255,255,255,.72);white-space:nowrap;margin-right:2px}
+  }
+
+  /* 1. PREMIUM (bergside/awesome-design-skills@premium) */
+  html[data-style="premium"]{--bg:#FFFFFF;--surface:#F5F5F7;--paper:#FFFFFF;--ink:#111827;--muted:#6B7280;--line:#E5E7EB;--accent:#3B82F6;--accent-ink:#FFFFFF;--gold:#3B82F6}
+  html[data-style="premium"] body{background:#FFFFFF !important;color:#111827 !important;font-family:'Inter',-apple-system,system-ui,sans-serif !important}
+  html[data-style="premium"] header{background:rgba(255,255,255,.88) !important;border-bottom:1px solid #E5E7EB !important;color:#111827 !important}
+  html[data-style="premium"] :is(h1,h2,h3,.brand){font-family:'Inter',-apple-system,system-ui,sans-serif !important;text-transform:none !important;letter-spacing:-0.03em !important;color:#111827 !important}
+  html[data-style="premium"] :is(.btn,.cta){border-radius:999px !important;border-color:#E5E7EB !important;transition:transform .28s cubic-bezier(.22,1,.36,1),background .2s !important}
+  html[data-style="premium"] :is(.btn-accent,.btn-primary){background:#3B82F6 !important;border-color:#3B82F6 !important;color:#fff !important}
+  html[data-style="premium"] :is(.btn-line,.btn-outline){background:#F5F5F7 !important;border-color:#E5E7EB !important;color:#111827 !important}
+  html[data-style="premium"] :is(.panel,.srv-list,.card,.media,.box,.item,.sheet,.facts,.map,.widget){background:#F5F5F7 !important;border:1px solid #E5E7EB !important;border-radius:20px !important;color:#111827 !important;box-shadow:0 12px 36px -24px rgba(17,24,39,.18) !important}
+  html[data-style="premium"] :is(.fact,.srv-row){border-color:#E5E7EB !important}
+  html[data-style="premium"] .srv-row strong{color:#3B82F6 !important}
+  html[data-style="premium"] :is(p,small,.sub,.fact span,.nav-links,.photo-note,footer){color:#6B7280 !important}
+  html[data-style="premium"] .mobile-bar{background:rgba(255,255,255,.94) !important;border-top:1px solid #E5E7EB !important}
+  html[data-style="premium"] section,html[data-style="premium"] .hero{border-color:#E5E7EB !important}
+
+  /* 2. EDITORIAL (bergside/awesome-design-skills@editorial) */
+  html[data-style="editorial"]{--bg:#FFFFFF;--surface:#F1F1F1;--paper:#FFFFFF;--ink:#111111;--muted:#52525B;--line:#111111;--accent:#111111;--accent-ink:#FFFFFF;--gold:#111111}
+  html[data-style="editorial"] body{background:#FFFFFF !important;color:#111111 !important;font-family:'Gelasio',Georgia,serif !important}
+  html[data-style="editorial"] header{background:#FFFFFF !important;border-bottom:2px solid #111111 !important;color:#111111 !important}
+  html[data-style="editorial"] :is(h1,h2,h3,.brand){font-family:'Gelasio',Georgia,serif !important;text-transform:none !important;letter-spacing:-0.02em !important;color:#111111 !important}
+  html[data-style="editorial"] :is(.btn,.cta){border-radius:0px !important;border:1px solid #111111 !important;font-family:system-ui,sans-serif !important;text-transform:uppercase !important;letter-spacing:.06em !important;font-size:.82rem !important}
+  html[data-style="editorial"] :is(.btn-accent,.btn-primary){background:#111111 !important;color:#FFFFFF !important}
+  html[data-style="editorial"] :is(.btn-line,.btn-outline){background:#FFFFFF !important;color:#111111 !important}
+  html[data-style="editorial"] :is(.panel,.srv-list,.card,.media,.box,.item,.sheet,.facts,.map,.widget,.gitem){background:#FFFFFF !important;border:1px solid #111111 !important;border-radius:0px !important;color:#111111 !important;box-shadow:none !important}
+  html[data-style="editorial"] img{filter:contrast(1.04) saturate(.88)}
+  html[data-style="editorial"] :is(.fact,.srv-row){border-color:#D4D4D8 !important}
+  html[data-style="editorial"] .srv-row strong{color:#111111 !important}
+  html[data-style="editorial"] :is(p,small,.sub,.fact span,.nav-links,.photo-note,footer){color:#52525B !important}
+  html[data-style="editorial"] .mobile-bar{background:#FFFFFF !important;border-top:2px solid #111111 !important}
+  html[data-style="editorial"] section,html[data-style="editorial"] .hero{border-color:#D4D4D8 !important}
+
+  /* 3. BENTO (bergside/awesome-design-skills@bento) */
+  html[data-style="bento"]{--bg:#FFF5E6;--surface:#FFFFFF;--paper:#FAD4C0;--ink:#111827;--muted:#4B5563;--line:rgba(17,24,39,.12);--accent:#111827;--accent-ink:#FFF5E6;--gold:#80A1C1}
+  html[data-style="bento"] body{background:#FFF5E6 !important;color:#111827 !important;font-family:'Inter',system-ui,sans-serif !important}
+  html[data-style="bento"] header{background:rgba(255,245,230,.92) !important;border-bottom:1px solid rgba(17,24,39,.12) !important;color:#111827 !important}
+  html[data-style="bento"] :is(h1,h2,h3,.brand){font-family:'Inter',system-ui,sans-serif !important;text-transform:none !important;letter-spacing:-0.03em !important;color:#111827 !important}
+  html[data-style="bento"] :is(.btn,.cta){border-radius:999px !important;border:1px solid rgba(17,24,39,.15) !important}
+  html[data-style="bento"] :is(.btn-accent,.btn-primary){background:#111827 !important;color:#FFF5E6 !important;border-color:#111827 !important}
+  html[data-style="bento"] :is(.btn-line,.btn-outline){background:#FAD4C0 !important;color:#111827 !important;border-color:rgba(17,24,39,.12) !important}
+  html[data-style="bento"] :is(.panel,.srv-list,.card,.media,.box,.item,.sheet,.facts,.map,.widget,.gitem){background:#FFFFFF !important;border:1px solid rgba(17,24,39,.1) !important;border-radius:24px !important;color:#111827 !important;box-shadow:0 8px 24px -18px rgba(17,24,39,.18) !important}
+  html[data-style="bento"] .panel{background:#FAD4C0 !important}
+  html[data-style="bento"] :is(.fact,.srv-row){border-color:rgba(17,24,39,.1) !important}
+  html[data-style="bento"] .srv-row strong{color:#111827 !important;background:#FAD4C0;padding:3px 10px;border-radius:999px;font-size:.86rem !important}
+  html[data-style="bento"] :is(p,small,.sub,.fact span,.nav-links,.photo-note,footer){color:#4B5563 !important}
+  html[data-style="bento"] .mobile-bar{background:rgba(255,245,230,.96) !important;border-top:1px solid rgba(17,24,39,.12) !important}
+  html[data-style="bento"] section,html[data-style="bento"] .hero{border-color:rgba(17,24,39,.08) !important}
+
+  /* 4. MINIMAL (bergside/awesome-design-skills@minimal) */
+  html[data-style="minimal"]{--bg:#F4F4F1;--surface:#F4F4F1;--paper:#FFFFFF;--ink:#0C0C09;--muted:#5B5B53;--line:#D6D6CE;--accent:#0C0C09;--accent-ink:#F4F4F1;--gold:#312C85}
+  html[data-style="minimal"] body{background:#F4F4F1 !important;color:#0C0C09 !important;font-family:'Inter',system-ui,sans-serif !important}
+  html[data-style="minimal"] header{background:rgba(244,244,241,.94) !important;border-bottom:1px solid #D6D6CE !important;color:#0C0C09 !important}
+  html[data-style="minimal"] :is(h1,h2,h3,.brand){font-family:'Inter',system-ui,sans-serif !important;text-transform:none !important;letter-spacing:-0.03em !important;color:#0C0C09 !important}
+  html[data-style="minimal"] :is(.btn,.cta){border-radius:4px !important;border:1px solid #0C0C09 !important}
+  html[data-style="minimal"] :is(.btn-accent,.btn-primary){background:#0C0C09 !important;color:#F4F4F1 !important;border-color:#0C0C09 !important}
+  html[data-style="minimal"] :is(.btn-line,.btn-outline){background:transparent !important;color:#0C0C09 !important;border-color:#BDBDB4 !important}
+  html[data-style="minimal"] :is(.panel,.srv-list,.card,.media,.box,.item,.sheet,.facts,.map,.widget,.gitem){background:#FFFFFF !important;border:1px solid #D6D6CE !important;border-radius:6px !important;color:#0C0C09 !important;box-shadow:none !important}
+  html[data-style="minimal"] :is(.fact,.srv-row){border-color:#E5E5DE !important}
+  html[data-style="minimal"] .srv-row strong{color:#312C85 !important}
+  html[data-style="minimal"] :is(p,small,.sub,.fact span,.nav-links,.photo-note,footer){color:#5B5B53 !important}
+  html[data-style="minimal"] .mobile-bar{background:#F4F4F1 !important;border-top:1px solid #D6D6CE !important}
+  html[data-style="minimal"] section,html[data-style="minimal"] .hero{border-color:#D6D6CE !important}
+
+  /* 5. NEOBRUTALISM / ПОСТЕР (bergside/awesome-design-skills@neobrutalism) */
+  html[data-style="poster"]{--bg:#FBFBF9;--surface:#FFFFFF;--paper:#FDC800;--ink:#1C293C;--muted:#334155;--line:#1C293C;--accent:#FDC800;--accent-ink:#1C293C;--gold:#432DD7}
+  html[data-style="poster"] body{background:#FBFBF9 !important;color:#1C293C !important;font-family:'Inter',system-ui,sans-serif !important}
+  html[data-style="poster"] header{background:#FDC800 !important;border-bottom:3px solid #1C293C !important;color:#1C293C !important}
+  html[data-style="poster"] :is(h1,h2,h3,.brand){font-family:'Inter',system-ui,sans-serif !important;font-weight:800 !important;text-transform:uppercase !important;letter-spacing:-0.02em !important;color:#1C293C !important}
+  html[data-style="poster"] :is(.btn,.cta){border-radius:0px !important;border:2.5px solid #1C293C !important;box-shadow:4px 4px 0 #1C293C !important;font-weight:800 !important}
+  html[data-style="poster"] :is(.btn-accent,.btn-primary){background:#FDC800 !important;color:#1C293C !important}
+  html[data-style="poster"] :is(.btn-line,.btn-outline){background:#432DD7 !important;color:#FFFFFF !important}
+  html[data-style="poster"] :is(.panel,.srv-list,.card,.media,.box,.item,.sheet,.facts,.map,.widget,.gitem){background:#FFFFFF !important;border:2.5px solid #1C293C !important;border-radius:0px !important;box-shadow:5px 5px 0 #1C293C !important;color:#1C293C !important}
+  html[data-style="poster"] :is(.fact,.srv-row){border-color:#1C293C !important}
+  html[data-style="poster"] .srv-row strong{color:#1C293C !important;background:#FDC800;padding:2px 8px;border:2px solid #1C293C}
+  html[data-style="poster"] :is(p,small,.sub,.fact span,.nav-links,.photo-note,footer){color:#334155 !important}
+  html[data-style="poster"] .mobile-bar{background:#FDC800 !important;border-top:3px solid #1C293C !important}
+  html[data-style="poster"] section,html[data-style="poster"] .hero{border-color:#1C293C !important}
+
+  </style>
 </head>
 <body>
   <header>
@@ -113,6 +213,53 @@
       <a class="tel" href="tel:+79023340550">+7 (902) 334-05-50</a>
     </div>
   </header>
+
+  <!-- STYLE_SWITCHER_START -->
+  <div class="ssw-bar" id="sswBar" role="region" aria-label="Выбор стиля оформления сайта">
+    <span class="ssw-label">Примерить стиль:</span>
+    <div class="ssw-list">
+      <button type="button" class="ssw-btn is-active" data-set-style="original"><span class="ssw-dot" style="background:linear-gradient(135deg,#64748b,#0f172a)"></span>Свой</button>
+      <button type="button" class="ssw-btn" data-set-style="premium"><span class="ssw-dot" style="background:#3B82F6"></span>Премиум</button>
+      <button type="button" class="ssw-btn" data-set-style="editorial"><span class="ssw-dot" style="background:#111111"></span>Журнал</button>
+      <button type="button" class="ssw-btn" data-set-style="bento"><span class="ssw-dot" style="background:#FAD4C0"></span>Bento</button>
+      <button type="button" class="ssw-btn" data-set-style="minimal"><span class="ssw-dot" style="background:#F4F4F1"></span>Минимал</button>
+      <button type="button" class="ssw-btn" data-set-style="poster"><span class="ssw-dot" style="background:#FDC800"></span>Постер</button>
+    </div>
+  </div>
+  <script id="style-switcher-js">
+    (function(){
+      var key='site-style:'+location.pathname;
+      var root=document.documentElement;
+      var fontsLoaded=false;
+      function loadFonts(){
+        if(fontsLoaded)return; fontsLoaded=true;
+        var l=document.createElement('link');
+        l.rel='stylesheet';
+        l.href='https://fonts.googleapis.com/css2?family=Gelasio:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap';
+        document.head.appendChild(l);
+      }
+      function apply(st){
+        if(!st||st==='original'){root.removeAttribute('data-style');st='original';}
+        else{loadFonts();root.setAttribute('data-style',st);}
+        document.querySelectorAll('.ssw-btn').forEach(function(b){
+          var active=b.getAttribute('data-set-style')===st;
+          b.classList.toggle('is-active',active);
+          b.setAttribute('aria-pressed',active?'true':'false');
+        });
+        try{localStorage.setItem(key,st);}catch(e){}
+      }
+      document.querySelectorAll('.ssw-btn').forEach(function(b){
+        b.addEventListener('click',function(){apply(b.getAttribute('data-set-style'));});
+      });
+      var qs=new URLSearchParams(location.search).get('style');
+      var saved=null; try{saved=localStorage.getItem(key);}catch(e){}
+      var init=qs||saved||'original';
+      if(['original','premium','editorial','bento','minimal','poster'].indexOf(init)===-1)init='original';
+      apply(init);
+    })();
+  </script>
+  <!-- STYLE_SWITCHER_END -->
+
   <main>
     <div class="hero">
       <div class="wrap hero-grid">

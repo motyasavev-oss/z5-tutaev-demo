@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Кузовной центр «5 Звезд» — Тутаев</title>
+  <title>Кузовной центр «5 Звезд» — кузовной ремонт и покраска в Тутаеве</title>
   <meta name="description" content="Кузовной центр «5 Звезд» в Тутаеве (ул. Медовая, 8 (пос. Фоминское, напротив АЗС «Газпром»)). Кузовной ремонт, покраска, геометрия, сварка, бамперы." />
   <meta property="og:title" content="Кузовной центр «5 Звезд» — Тутаев" />
   <meta property="og:description" content="Кузовной центр «5 Звезд» в Тутаеве (ул. Медовая, 8 (пос. Фоминское, напротив АЗС «Газпром»)). Кузовной ремонт, покраска, геометрия, сварка, бамперы." />
@@ -89,12 +89,21 @@
     }
       :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+  .photo-note { font-size:0.74rem; opacity:0.65; margin:8px 2px 0; text-align:right; }
+  
+  @media (max-width: 520px) { .nav { gap: 8px; } .brand { font-size: 0.98rem; min-width: 0; } .tel { font-size: 0.8rem; flex-shrink: 0; } .brand-xs-hide { display: none; } }
+  @media (max-width: 360px) { .wrap { width: min(100% - 18px, 1180px); } .brand { font-size: 0.9rem; } .tel { font-size: 0.76rem; } }
   </style>
+  <link rel="canonical" href="https://motyasavev-oss.github.io/z5-tutaev-demo/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motyasavev-oss.github.io/z5-tutaev-demo/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Кузовной центр «5 Звезд»", "url": "https://motyasavev-oss.github.io/z5-tutaev-demo/", "telephone": "+7 (902) 334-05-50", "address": {"@type": "PostalAddress", "streetAddress": "ул. Медовая, 8 (пос. Фоминское, напротив АЗС «Газпром»)", "addressLocality": "Тутаев", "addressCountry": "RU"}, "description": "Кузовной ремонт, покраска, геометрия, сварка, бамперы", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.4", "bestRating": "5"}}</script>
 </head>
 <body>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#">Кузовной центр «5 Звезд»</a>
+      <a class="brand" href="#"><span class="brand-xs-hide">Кузовной центр </span>«5 Звезд»</a>
       <nav class="nav-links">
         <a href="#services">Услуги</a>
         
@@ -108,15 +117,16 @@
     <div class="hero">
       <div class="wrap hero-grid">
         <div>
-          <h1>Кузовной ремонт любой сложности в Тутаевее</h1>
+          <h1>Кузовной ремонт любой сложности в Тутаеве</h1>
           <p>Восстановление геометрии, сварочные и жестяные работы, покраска кузова, ремонт бамперов, полировка и шиномонтаж.</p>
           <div class="actions">
-            <a class="btn btn-accent" href="tel:+79023340550" target="_blank" rel="noopener">Позвонить на осмотр</a>
+            <a class="btn btn-accent" href="tel:+79023340550">Позвонить на осмотр</a>
             <a class="btn btn-line" href="https://vk.com/z5autoru" target="_blank" rel="noopener">ВКонтакте</a>
           </div>
         </div>
         <div class="panel">
-          <div class="panel-photo"><img src="assets/hero.jpg" alt="Кузовной центр «5 Звезд» — Тутаев" /></div>
+          <div class="panel-photo"><picture><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="Кузовной центр «5 Звезд» — Тутаев"  width="1280" height="853" decoding="async"></picture>
+        <p class="photo-note">Иллюстративное фото — заменим на ваши реальные снимки</p></div>
           <div class="panel-body">
             <div class="fact"><span>Рейтинг</span><strong>4.4 (60+ оценок на Яндекс Картах)</strong></div>
             <div class="fact"><span>Адрес</span><strong>ул. Медовая, 8 (пос. Фоминское, напротив АЗС «Газпром»)</strong></div>
@@ -149,7 +159,7 @@
             <a class="btn btn-line" href="https://yandex.ru/maps/?text=5+Звезд+Тутаев+Медовая+8" target="_blank" rel="noopener">Яндекс Карты</a>
           </div>
         </div>
-        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=39.545312%2C57.856203&z=15&pt=39.545312,57.856203,pm2rdm" title="Кузовной центр «5 Звезд» на карте"></iframe></div>
+        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=39.545312%2C57.856203&z=15&pt=39.545312,57.856203,pm2rdm" title="Кузовной центр «5 Звезд» на карте" loading="lazy"></iframe></div>
       </div>
     </section>
   </main>
